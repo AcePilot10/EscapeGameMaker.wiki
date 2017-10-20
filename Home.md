@@ -1,0 +1,1 @@
+Escape Game Maker - A Unity package giving the necessary assets to make a traditional 2D escape-style game with ease. View all documentation here.
