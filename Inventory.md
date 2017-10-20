@@ -1,0 +1,1 @@
+A global class that is the nucleus of the Inventory System.
