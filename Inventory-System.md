@@ -1,0 +1,1 @@
+The Inventory System is a package that handles all storage of items as well as display them as a UI in the game.
